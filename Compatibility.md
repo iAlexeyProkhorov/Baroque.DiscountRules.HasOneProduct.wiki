@@ -1,0 +1,2 @@
+# Compatibility
+Plugin is absolutely compatible with [standard nopCommerce plugin](https://www.nopcommerce.com/en/has-one-product-discount-requirement-rule). So, if you have already installed [standard 'Has One Product' plugin](https://www.nopcommerce.com/en/has-one-product-discount-requirement-rule), you can just upload this plugin without installation. All your requirement rules should stay in DB.

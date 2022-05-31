@@ -9,9 +9,3 @@ This plugin should make this work simpler, because now you can edit discount req
 ![alt text](https://github.com/iAlexeyProkhorov/iAlexeyProkhorov/blob/main/Content/Has%20One%20Product/420.png)
 
 It looks like standrd nopCommerce admin table with inline edit mode 🙂. Try it! I hope you will be pleased 😉.
-
-## Here you can find other plugin information:
-* [Compatibility](https://github.com/iAlexeyProkhorov/Baroque.DiscountRules.HasOneProduct/wiki/Compatibility);
-* [Install](https://github.com/iAlexeyProkhorov/Baroque.DiscountRules.HasOneProduct/wiki/Install);
-* [Uninstall](https://github.com/iAlexeyProkhorov/Baroque.DiscountRules.HasOneProduct/wiki/Uninstall);
-* [Get started](https://github.com/iAlexeyProkhorov/Baroque.DiscountRules.HasOneProduct/wiki/Get-started);

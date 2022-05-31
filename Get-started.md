@@ -28,6 +28,6 @@ Kudos! You successfully install plugin on your site. Now you can add it to your 
 Don't forget to push _'Search'_ button after put searching parameters😉;
 * Now select needed products and push _'Save'_ button in window bottom side;
 ![](https://github.com/iAlexeyProkhorov/iAlexeyProkhorov/blob/main/Content/Has%20One%20Product/save%20products.png?raw=true)
-* **Kudos!🎉** Now you add products to your discount requirement rule!😀
+* **Kudos!🎉** Now your discount requirement rule will works with added products!😀
 ![](https://github.com/iAlexeyProkhorov/iAlexeyProkhorov/blob/main/Content/Has%20One%20Product/added%20products.png?raw=true)
 

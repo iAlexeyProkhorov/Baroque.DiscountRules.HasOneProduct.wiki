@@ -1,0 +1,1 @@
+Plugin uninstallation process
